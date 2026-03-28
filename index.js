@@ -185,12 +185,3 @@
 // }
 
 // console.log(getWindowSums([1, 2, 3, 4, 5], 3));
-
-let sorted = split("").toSorted().join("");
-function isAnagram(a, b) {
-  return a.sorted === b.sorted;
-}
-
-console.log(isAnagram("listen", "silent")); // true
-isAnagram("hello", "world"); // false
-isAnagram("aabb", "bbaa"); // truevvv
